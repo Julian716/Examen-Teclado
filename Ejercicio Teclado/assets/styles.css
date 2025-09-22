@@ -1,0 +1,79 @@
+html, body {
+    background: #222; /* Color de fondo oscuro */
+    display: flex; /*centrar */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    height: 100vh; /* Ocupa toda la altura de la ventana */
+}
+
+.telefono {
+    background: #333; /* Fondo del teléfono */
+    border-radius: 30px; /* Bordes redondeados */
+    box-shadow: 0 0 20px #000; /* Sombra */
+    width: 320px; /* Ancho fijo */
+    padding: 20px 20px 30px 20px; /* Espaciado interno */
+    display: flex;
+    flex-direction: column; /* Elementos en columna */
+    align-items: center; /* Centra los elementos hijos */
+}
+
+.pantalla {
+    background: #111; /* Fondo de la pantalla */
+    color: #0f0; /* Texto verde */
+    font-size: 1.5em; /* Tamaño de fuente grande */
+    border-radius: 10px;
+    width: 100%;
+    height: 60px;
+    margin-bottom: 20px; /* Espacio debajo de la pantalla */
+    padding: 10px;
+    box-sizing: border-box; /* Incluye el padding en el tamaño */
+    text-align: left;
+}
+
+.teclado {
+    display: grid; /* Usa grid para el teclado */
+    grid-template-columns: repeat(3, 70px); /* 3 columnas de 70px */
+    gap: 10px; /* Espacio entre botones */
+}
+
+.tecla {
+    background: #444; /* Fondo de los botones */
+    color: #fff; /* Texto blanco */
+    font-size: 1.2em;
+    border: none; /* Sin borde */
+    border-radius: 10px;
+    padding: 18px 0; /* Espaciado interno */
+    cursor: pointer; /* Cursor tipo mano */
+    transition: background 0.2s; /* Transición suave al presionar */
+    position: relative;
+}
+
+.tecla:active {
+    background: #666; /* Color al presionar */
+}
+
+.tecla span {
+    display: block; /* Muestra las letras debajo del número */
+    font-size: 0.7em; /* Letras más pequeñas */
+    color: #aaa; /* Letras en gris claro */
+}
+
+.acciones {
+    margin-top: 15px; /* Espacio arriba de los botones de acción */
+    display: flex;
+    gap: 10px;
+}
+
+.acciones button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+    background: #0a0; /* Fondo verde */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.acciones button:active {
+    background: #070; /* Verde más oscuro al presionar */
+}
